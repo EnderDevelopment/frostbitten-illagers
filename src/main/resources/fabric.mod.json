@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "frostillagers",
+  "version": "1.0.0",
+  "name": "Frost Illagers",
+  "description": "Icy, snow-based variants of the Vindicator, Pillager and Evoker with glowing blue eyes. They keep the original behaviors, weapons and illager affiliations and can serve as raid captains.",
+  "authors": [
+    "EnderDevelopment"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.enderdevelopment.frostillagers.FrostIllagersMod"
+    ],
+    "client": [
+      "com.enderdevelopment.frostillagers.client.FrostIllagersClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "fabric-api": "*"
+  }
+}
